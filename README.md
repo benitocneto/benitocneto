@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <code>JavaScript</code> • <code>Python</code> • <code>SQL</code><br/>
+  <code>JavaScript</code> • <code>Python</code> <br/>
 </p>
 
 <p align="center">
