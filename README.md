@@ -18,7 +18,7 @@
 
 - 💼 Tenho grande interesse em Engenharia de Software e IA aplicada.
 - 🎓 Ciência da Computação na Universidade de Fortaleza (Unifor).
-- 🤖 Prototipei um agente auditor de UI/UX, desenvolvi um sistema de controle de estoque e participo do desenvolvimento de uma solução de visão computacional para leitura de fluxo de clientes em conveniências, no GIAPSI (Unifor).
+- 🤖 Prototipei um agente auditor de UI/UX e participo do desenvolvimento de uma solução de visão computacional para leitura de fluxo de clientes em conveniências, no GIAPSI (Unifor).
 - 🌎 Aberto a oportunidades de estágio em desenvolvimento de software com equipes nacionais, de forma remota ou híbrida (Fortaleza/CE).
 
 ### 🛠️ Projetos
