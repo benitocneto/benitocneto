@@ -4,7 +4,6 @@
 
 <p align="center">
   <code>JavaScript</code> • <code>Python</code> • <code>SQL</code><br/>
-  <code>RAG</code> • <code>pgvector</code> • <code>Claude Code</code>
 </p>
 
 <p align="center">
